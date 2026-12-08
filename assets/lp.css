@@ -314,18 +314,20 @@ mark{background:linear-gradient(transparent 55%,var(--mark) 55%);color:inherit;f
   .fv-tags{order:-1}
   .fv-ribbon{font-size:15px;justify-content:center;gap:8px}
   .fv-ribbon::before,.fv-ribbon::after{width:9px;height:9px}
-  .fv h1 .l1{font-size:13.6vw}
+  .fv h1 .l1{font-size:12.6vw;white-space:nowrap}
   .fv h1 .l2{font-size:8.6vw}
   .fv-tags{justify-content:center;font-size:12px;gap:5px;margin:0 0 10px}
   .fv-tags b{font-size:14px;padding:2px 8px}
-  .fv-proof{padding:0;margin-top:10px;display:grid;grid-template-columns:42% 58%;align-items:end}
-  .fv-stat{grid-column:1/-1;margin:0 14px 6px;order:-1}
-  .fv-stat p{font-size:13px;margin-bottom:2px}
-  .fv-stat div strong{font-size:46px}
-  .fv-person{position:absolute;left:-6px;bottom:0;margin:0;width:40%}
+  .fv-proof{padding:0;margin-top:12px;display:grid;grid-template-columns:47% 53%;align-content:end;align-items:end;min-height:66vw}
+  .fv-stat{grid-column:2;margin:0 12px 4px 0;order:-1}
+  .fv-stat p{font-size:12px;margin-bottom:2px}
+  .fv-stat div{gap:5px;padding:2px 6px}
+  .fv-stat div span{font-size:3.2vw}
+  .fv-stat div strong{font-size:10.4vw}
+  .fv-person{position:absolute;left:-2px;bottom:0;margin:0;width:49%}
   .fv-person img{width:100%}
-  .medals{grid-column:2;gap:8px;padding:12px 10px 0 0;justify-content:flex-end}
-  .medal{width:25vw;height:25vw}
+  .medals{grid-column:2;gap:6px;padding:10px 10px 0 0;justify-content:flex-end}
+  .medal{width:23vw;height:23vw}
   .medal span{font-size:2.6vw}.medal strong{font-size:6.6vw}
   .medal::before{bottom:6%;font-size:6px}
   .fv-proof .note{grid-column:2;font-size:8px;padding:8px 8px 14px 0;margin:0;line-height:1.4;min-height:16vw}
